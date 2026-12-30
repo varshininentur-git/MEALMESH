@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#123c2f"><title>MealMesh — Good Food. Better Futures.</title>
+  <link rel="stylesheet" href="styles.css?v=minimal2026">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar"><a class="brand" href="#home" data-view="home"><span class="brand-icon">✳</span>mealmesh<span class="period">.</span></a><nav class="main-nav"><button data-action="scroll-how">How it works</button><button data-view="explore">Explore food</button><button data-view="pulse">RescuePulse AI</button><button data-view="impact">Impact</button></nav><div class="top-actions"><span class="offline-pill"><i></i> HACKATHON DEMO</span><span class="sample-state" id="sampleState">USER DATA ONLY</span><button class="role-trigger" id="roleTrigger"><span class="avatar" id="topAvatar">D</span><span id="roleName">Donor</span><span>⌄</span></button><button class="button nav-start" data-view="explore">Get started</button></div></header>
+    <main id="app"></main>
+    <footer><a class="brand" href="#home" data-view="home"><span class="brand-icon">✳</span>mealmesh<span class="period">.</span></a><span>Good Food. Better Futures.</span><span><button id="loadSample" data-action="load-sample">Load simulated sample data</button> · <button id="resetDemo">Clear local data</button></span></footer>
+  </div>
+  <div id="modalRoot"></div><div id="toastRoot" aria-live="polite"></div>
+  <script src="metrics.js?v=minimal2026"></script>
+  <script src="app.js?v=minimal2026"></script>
+</body></html>

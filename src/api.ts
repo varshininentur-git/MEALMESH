@@ -1,0 +1,3 @@
+const base=import.meta.env.VITE_API_URL||'http://localhost:4000/api';
+export async function api(path:string,options:RequestInit={}){const token=localStorage.getItem('mealmesh-token');const res=await fetch(base+path,{...options,headers:{'Content-Type':'application/json',...(token?{Authorization:`Bearer ${token}`} :{}),...(options.headers||{})}});const body=await res.json().catch(()=>({}));if(!res.ok)throw new Error(body.error||`Request failed (${res.status})`);return body}
+export async function login(email:string,password:string){const v=await api('/auth/login',{method:'POST',body:JSON.stringify({email,password})});localStorage.setItem('mealmesh-token',v.token);localStorage.setItem('mealmesh-user',JSON.stringify(v.user));return v.user}
